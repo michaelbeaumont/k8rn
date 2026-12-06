@@ -77,7 +77,7 @@ jobs:
           package_version=$(yq '.contents.packages[-1] | capture("=(?P<ver>[^-r@]*)").ver' images/${{ matrix.image }}.yaml)
           echo "version=${package_version:-latest}" >> "$GITHUB_OUTPUT"
       - name: Publish image
-        uses: chainguard-images/actions/apko-publish@44c0fd6adff42de34884b93fae6114aa731bea6f # v1.0.40
+        uses: chainguard-images/actions/apko-publish@39d5c9517c8cc21573588efebf53b7eafb459171 # v1.0.42
         id: publish
         with:
           config: images/${{ matrix.image }}.yaml
