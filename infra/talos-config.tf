@@ -174,7 +174,7 @@ ephemeral "talos_machine_configuration" "control_plane_nodes" {
       }
     }),
     templatefile("${path.module}/files/cp-k8s-version.yaml", {
-      version = "v1.37.2",
+      version = "v1.37.4",
     }),
     file("${path.module}/files/permissive-admission.yaml"),
     file("${path.module}/files/workloads-on-control.yaml"),
