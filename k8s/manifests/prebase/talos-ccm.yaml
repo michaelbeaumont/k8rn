@@ -27,7 +27,7 @@ spec:
       sourceRef:
         kind: HelmRepository
         name: siderolabs
-      version: 0.5.8
+      version: 0.5.9
   values:
     enabledControllers:
       - node-csr-approval
