@@ -73,7 +73,7 @@ spec:
                   name: immich-database-app
             - name: IMMICH_ALLOW_SETUP
               value: "false"
-            - name: IMMICH_MACHINE_LEARNING_URL
+            - name: IMMICH_CONFIG_MACHINE_LEARNING_URLS
               value: http://immich-machine-learning:3003
             - name: IMMICH_TELEMETRY_INCLUDE
               value: all
@@ -130,6 +130,10 @@ spec:
           volumeMounts:
             - mountPath: /data
               name: data
+            - mountPath: /cache
+              name: cache
+            - mountPath: /tmp
+              name: tmp
           resources:
             requests:
               memory: 1Gi
@@ -140,6 +144,12 @@ spec:
         - name: data
           persistentVolumeClaim:
             claimName: photos
+        - name: cache
+          emptyDir:
+            sizeLimit: 500Mi
+        - name: tmp
+          emptyDir:
+            sizeLimit: 500Mi
 ---
 # Source: immich/templates/server.yaml
 apiVersion: gateway.networking.k8s.io/v1
