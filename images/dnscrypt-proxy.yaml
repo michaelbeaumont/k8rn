@@ -4,7 +4,7 @@ contents:
     - https://dl-cdn.alpinelinux.org/alpine/edge/community
   packages:
     - alpine-baselayout-data=3.8.0-r0
-    - alpine-release=3.25.0-r0
+    - alpine-release=3.26.0_alpha20261225-r0
     - ca-certificates-bundle
     - dnscrypt-proxy=2.1.21-r0
 
