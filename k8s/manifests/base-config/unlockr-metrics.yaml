@@ -17,7 +17,7 @@ spec:
       sourceRef:
         kind: HelmRepository
         name: kube-prometheus
-      version: 13.0.0
+      version: 13.0.1
   values:
     config:
       modules:
