@@ -1,10 +1,10 @@
 contents:
   repositories:
-    - https://dl-cdn.alpinelinux.org/alpine/v3.24/main
+    - https://dl-cdn.alpinelinux.org/alpine/v3.25/main
   packages:
-    - alpine-baselayout-data=3.7.2-r1
-    - alpine-release=3.24.4-r0
-    - openssh-server-pam=10.3_p1-r2
+    - alpine-baselayout-data=3.8.0-r0
+    - alpine-release=3.25.1-r0
+    - openssh-server-pam=10.6_p2-r0
 
 accounts:
   users:
