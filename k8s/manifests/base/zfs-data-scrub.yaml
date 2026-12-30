@@ -46,7 +46,7 @@ spec:
                           - k8rn-core
           containers:
             - name: scrub
-              image: ghcr.io/michaelbeaumont/zfs-scrub:0.0.1
+              image: ghcr.io/michaelbeaumont/zfs-scrub:0.1.0
               imagePullPolicy: Always
               args:
                 - data
