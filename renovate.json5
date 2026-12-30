@@ -32,7 +32,12 @@
       matchDatasources: ["helm"],
       matchPackageNames: ["kube-prometheus-stack"],
       schedule: ["* 0 * * 0"],
-    }
+    },
+    {
+      matchDatasources: ["docker"],
+      matchPackageNames: ["ghcr.io/michaelbeaumont/nzbgetcom-extension-videosort"],
+      versioning: "regex:^(?<major>\\d+)(\\.(?<minor>\\d+))?(\\.(?<patch>\\d+))?(-r(?<build>\\d+))?$",
+    },
   ],
   customManagers: [
     {
