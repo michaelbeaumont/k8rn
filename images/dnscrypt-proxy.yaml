@@ -1,10 +1,10 @@
 contents:
   repositories:
-    - https://dl-cdn.alpinelinux.org/alpine/edge/main
-    - https://dl-cdn.alpinelinux.org/alpine/edge/community
+    - https://dl-cdn.alpinelinux.org/alpine/v3.25/main
+    - https://dl-cdn.alpinelinux.org/alpine/v3.25/community
   packages:
     - alpine-baselayout-data=3.8.0-r0
-    - alpine-release=3.25.0-r0
+    - alpine-release=3.25.1-r0
     - ca-certificates-bundle
     - dnscrypt-proxy=2.1.21-r0
 

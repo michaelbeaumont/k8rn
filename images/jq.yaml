@@ -1,9 +1,9 @@
 contents:
   repositories:
-    - https://dl-cdn.alpinelinux.org/alpine/edge/main
+    - https://dl-cdn.alpinelinux.org/alpine/v3.25/main
   packages:
     - alpine-baselayout-data=3.8.0-r0
-    - alpine-release=3.25.0-r0
+    - alpine-release=3.25.1-r0
     - bash=5.3.9-r2
     - jq=1.8.2-r0
 
