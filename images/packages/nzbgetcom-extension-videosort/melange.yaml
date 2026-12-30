@@ -1,7 +1,7 @@
 package:
   name: nzbgetcom-extension-videosort
   version: "10.7"
-  epoch: 0
+  epoch: 1
   description: nzbgetcom extension VideoSort
   target-architecture:
     - x86_64
@@ -12,7 +12,7 @@ package:
 environment:
   contents:
     repositories:
-      - https://dl-cdn.alpinelinux.org/alpine/v3.24/main
+      - https://dl-cdn.alpinelinux.org/alpine/v3.25/main
     packages:
       - bash
       - ca-certificates-bundle
