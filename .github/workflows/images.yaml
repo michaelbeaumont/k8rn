@@ -63,7 +63,7 @@ jobs:
           echo "dep=$(yq '.contents.packages[] | capture("(?P<pkg>[^=]+)=?[^@]*@local").pkg' images/${{ matrix.image }}.yaml)" >> "$GITHUB_OUTPUT"
           mkdir images/packages/out
       - name: Build APK packages
-        uses: chainguard-dev/actions/melange-build@a9d4aa7202a63f8a6b8f81bb1570a0ca54460ac5
+        uses: chainguard-dev/actions/melange-build@0863f45219c1d06a5b4e5673ac9c479e0c584fa3 # v1.8.8
         if: steps.get-apk-dep.outputs.dep
         with:
           workdir: "${{ github.workspace }}/images"
