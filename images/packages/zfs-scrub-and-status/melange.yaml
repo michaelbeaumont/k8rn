@@ -1,6 +1,6 @@
 package:
   name: zfs-scrub-and-status
-  version: 0.0.1
+  version: 0.1.0
   epoch: 0
   description: Run zfs scrub and output status
   target-architecture:
@@ -9,7 +9,7 @@ package:
 environment:
   contents:
     repositories:
-      - https://dl-cdn.alpinelinux.org/alpine/v3.24/main
+      - https://dl-cdn.alpinelinux.org/alpine/v3.25/main
     packages:
       - bash
 
