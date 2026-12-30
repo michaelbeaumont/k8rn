@@ -74,10 +74,10 @@
       fileFormat: "yaml",
       managerFilePatterns: ["/^images/[^/]+\\.ya?ml$/"],
       matchStrings: [
-         "contents.packages[$contains($, /@local$/)].{ 'depName': $substringBefore($, '='), 'currentValue': $string($match($substringAfter($, '='), /(.+)@local/)[0].groups[0]) }[currentValue != depName]",
+        "contents.packages[$contains($, /^[^=~<>@]+=[^=@]+@local$/)].{ 'depName': $substringBefore($, '='), 'currentValue': $substringBefore($substringAfter($, '='), '@') }",
       ],
       datasourceTemplate: "custom.melange",
-      versioningTemplate: "loose",
+      versioningTemplate: "apk",
     },
     {
       customType: "jsonata",
@@ -126,7 +126,7 @@
       defaultRegistryUrlTemplate: "file://images/packages/{{packageName}}/melange.yaml",
       format: "yaml",
       transformTemplates: [
-        "{ \"releases\": [ { \"version\": $.package.version } ] }",
+        "{ \"releases\": [ { \"version\": $.package.version & \"-r\" & $string($exists($.package.epoch) ? $.package.epoch : 0) } ] }",
       ],
     },
   },
