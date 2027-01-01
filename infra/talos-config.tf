@@ -151,6 +151,10 @@ locals {
       templatefile("${path.module}/files/dnscrypt-ui.yaml.tmpl", {
         node_ips = local.tailscale_cidrs,
       }),
+      contains(node.tags, "serial-modem") ? [
+        file("${path.module}/files/serial-modem.yaml"),
+        file("${path.module}/files/cri-device-ownership.yaml"),
+      ] : [],
     ] if contains(keys(merge(local.control_plane_nodes, local.worker_nodes)), name)
   }
 }
